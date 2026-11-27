@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateSystemDescription": "Standard 10-20 template coordinates from EasyCap/NIRx montage",
+  "NIRSCoordinateUnits": "mm"
+}

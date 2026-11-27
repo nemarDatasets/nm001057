@@ -1,0 +1,24 @@
+{
+  "Name": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "EthicsApprovals": [
+    "The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study. (europepmc:PMC13293605 (openalex))"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25430/researchdata.cab.unipd.it.00001403",
+      "URL": "https://researchdata.cab.unipd.it/1403/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7554/elife.109096",
+    "https://researchdata.cab.unipd.it/1403/"
+  ],
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

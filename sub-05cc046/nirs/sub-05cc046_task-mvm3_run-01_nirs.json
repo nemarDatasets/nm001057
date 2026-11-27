@@ -1,0 +1,13 @@
+{
+  "TaskName": "mvm3",
+  "InstitutionName": "University of Padova",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSPort ",
+  "TaskDescription": "newbonrs verbal memory task",
+  "SamplingFrequency": 7.6293919484280295,
+  "NIRSChannelCount": 84,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 15,
+  "CapManafacturer": "EasyCap",
+  "RecordingType": "continuous"
+}

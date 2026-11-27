@@ -1,0 +1,20 @@
+{
+  "name": {
+    "Description": "Label of the channel"
+  },
+  "type": {
+    "Description": "Type of channel"
+  },
+  "source": {
+    "Description": "Name of the source"
+  },
+  "detector": {
+    "Description": "Name of the detector"
+  },
+  "wavelength_nominal": {
+    "Description": "Wavelength of light in nm"
+  },
+  "unit": {
+    "Description": "Physical unit of the value represented in this channel"
+  }
+}

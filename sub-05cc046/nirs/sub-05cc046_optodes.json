@@ -1,0 +1,26 @@
+{
+  "name": {
+    "Description": "Name of the optode"
+  },
+  "type": {
+    "Description": "Type of optode"
+  },
+  "x": {
+    "Description": "Recorded position along the x-axis in mm"
+  },
+  "y": {
+    "Description": "Recorded position along the y-axis in mm"
+  },
+  "z": {
+    "Description": "Recorded position along the z-axis in mm"
+  },
+  "template_x": {
+    "Description": "Ideal position along the x-axis in mm"
+  },
+  "template_y": {
+    "Description": "Ideal position along the y-axis in mm"
+  },
+  "template_z": {
+    "Description": "Ideal position along the z-axis in mm"
+  }
+}
