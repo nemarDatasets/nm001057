@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Silvia Benavides-Varela": {
+      "orcid": "0000-0003-4818-7372"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25430/researchdata.cab.unipd.it.00001403",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/elife.109096",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001057",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001057",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "444 MB (46 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains recordings from sleeping newborns tested on verbal episodic memory. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word during the retention period, and then tested with either the familiarized word or a novel word. The protocol was repeated after a 9-minute silent interval, with the word conditions counterbalanced across two groups (XyX then XyZ, or XyZ then XyX).",
+  "methods_description": "Newborns were tested while sleeping. Each of two parts comprised 5 blocks of familiarization with a two-syllable word spoken by a female voice, 5 blocks of interference with a different word spoken by another voice, and 5 test blocks with either the familiarized word or a new word. The two parts were separated by 9 minutes of silence, and the words and voices differed between parts. Group A heard XyX then XyZ; Group B heard XyZ then XyX.",
+  "keywords": [
+    {
+      "term": "newborns"
+    },
+    {
+      "term": "verbal memory"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "interference"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "infant development"
+    }
+  ],
+  "source_hash": "ac8cb48384c2e7a893668b5a956f9e598326d03589053f151e0b56cb98253dc5"
+}
