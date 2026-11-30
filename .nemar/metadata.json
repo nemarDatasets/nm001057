@@ -1,11 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns (0-4 days old) tested on verbal episodic memory. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word during retention, and then tested with either the familiarized word or a novel word, in two parts separated by silence. The data are in SNIRF format and cover frontal, temporal and parietal regions.",
+  "methods_description": "fNIRS recorded with a NIRx NIRSport system (760 and 850 nm sources; 16 sources and 15 detectors forming 42 channels, placed on the 10-20 system; sampling rate about 7.63 Hz). Newborns were tested while asleep. Each session had familiarisation, interference and test blocks (5 blocks each), then 9 minutes of silence, then a second part with the same structure using different words and voices. Group A heard XyX then XyZ; Group B heard XyZ then XyX.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Silvia Benavides-Varela": {
       "orcid": "0000-0003-4818-7372"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "newborns"
+    },
+    {
+      "term": "verbal memory"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "interference"
+    },
+    {
+      "term": "Infant, Newborn",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25430/researchdata.cab.unipd.it.00001403",
@@ -28,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "444 MB (46 files)"
   ],
@@ -46,27 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains recordings from sleeping newborns tested on verbal episodic memory. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word during the retention period, and then tested with either the familiarized word or a novel word. The protocol was repeated after a 9-minute silent interval, with the word conditions counterbalanced across two groups (XyX then XyZ, or XyZ then XyX).",
-  "methods_description": "Newborns were tested while sleeping. Each of two parts comprised 5 blocks of familiarization with a two-syllable word spoken by a female voice, 5 blocks of interference with a different word spoken by another voice, and 5 test blocks with either the familiarized word or a new word. The two parts were separated by 9 minutes of silence, and the words and voices differed between parts. Group A heard XyX then XyZ; Group B heard XyZ then XyX.",
-  "keywords": [
-    {
-      "term": "newborns"
-    },
-    {
-      "term": "verbal memory"
-    },
-    {
-      "term": "episodic memory"
-    },
-    {
-      "term": "interference"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "infant development"
-    }
-  ],
-  "source_hash": "ac8cb48384c2e7a893668b5a956f9e598326d03589053f151e0b56cb98253dc5"
+  "source_hash": "b73bd5dc75a83c5b022eb3d9f7e2fd5620e5d63a7d21f32d5dec860787fa9df0"
 }
