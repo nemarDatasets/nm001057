@@ -1,3 +1,5 @@
+# Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd
+
 Experiment testing newborns' verbal memory when an interfering word acoustically different from the familiarization word is presented during the retention period.
 Infants were tested while sleeping.
 
@@ -16,3 +18,10 @@ The words and the voices of the first part were different from the second part
 
 Group A: Part 1 = XyX, Part 2 = XyZ
 Group B: Part 1 = XyZ, Part 2 = XyX
+
+## This deposit
+
+- This deposit contains fNIRS recordings in SNIRF format: 45 newborns, one recording each (sub-<code>/nirs/sub-<code>_task-mvm3_run-01_nirs.snirf), with channels.tsv, optodes.tsv, coordsystem.json and _nirs.json sidecars. Each SNIRF file holds 84 channels (42 source-detector channels x 2 wavelengths, raw continuous-wave amplitude, SNIRF dataType 1) from 16 sources and 15 detectors, sampled at about 7.63 Hz.
+- Acquisition (paper, doi:10.7554/eLife.109096): NIRx NIRSport, light sources of 760 and 850 nm, 16 sources and 15 detectors forming 42 channels, positioned on the 10-20 system over the inferior frontal gyrus, superior temporal gyrus and parietal lobes; mean source-detector distance 2.13 cm; 7.63 Hz. Newborns were tested asleep. optodes.tsv gives standard 10-20 template coordinates (EasyCap/NIRx montage, mm) in the template columns, not positions measured on the infants.
+- Cohort (aggregate, participants.tsv): 45 newborns, 22 female and 23 male, aged 0-4 days; gestational age 37-41 weeks (44 given); birth weight 2400-4180 g (43 given). The paper reports newborns recruited at the University Hospital of Padova between May and September 2023, 32 of them analysed (18 female) and 11 excluded; the release does not say which of its 45 recordings the paper analysed.
+- Source release: Research Data Unipd, MVM Study with newborns, doi:10.25430/researchdata.cab.unipd.it.00001403 (item 1403, deposited 23 October 2024; files MVM_DATA-bids_NEW.zip and README.txt; CC BY 4.0). A newer version of the item was deposited on 28 May 2025; this deposit cites item 1403. The protocol text above is the release README.

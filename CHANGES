@@ -1,2 +1,7 @@
+1.0.1 2026-11-30
+  - README.md: title and a section added stating that the deposit holds fNIRS recordings in SNIRF format, with acquisition and channel setup, the aggregate newborn cohort, the files, and the exact source release.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
