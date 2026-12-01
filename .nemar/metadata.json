@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns (0-4 days old) tested on verbal episodic memory. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word during retention, and then tested with either the familiarized word or a novel word, in two parts separated by silence. The data are in SNIRF format and cover frontal, temporal and parietal regions.",
-  "methods_description": "fNIRS recorded with a NIRx NIRSport system (760 and 850 nm sources; 16 sources and 15 detectors forming 42 channels, placed on the 10-20 system; sampling rate about 7.63 Hz). Newborns were tested while asleep. Each session had familiarisation, interference and test blocks (5 blocks each), then 9 minutes of silence, then a second part with the same structure using different words and voices. Group A heard XyX then XyZ; Group B heard XyZ then XyX.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns (0-4 days old) performing a verbal episodic memory paradigm. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word, and then tested with either the familiar word or a new word. The design is repeated after a 9-minute silent interval with the conditions swapped. The data are provided in BIDS format with SNIRF files.",
+  "methods_description": "Recordings used a NIRx NIRSport system with 760 and 850 nm sources. 16 sources and 15 detectors formed 42 channels placed on the 10-20 system over inferior frontal, superior temporal and parietal regions. The mean source-detector distance was 2.13 cm and the sampling rate about 7.63 Hz. Newborns were tested while asleep at the University Hospital of Padova. The protocol had two parts, each with 5 blocks of familiarisation, interference and test, separated by 9 minutes of silence.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "episodic memory"
     },
     {
-      "term": "interference"
+      "term": "language development"
     },
     {
       "term": "Infant, Newborn",
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b73bd5dc75a83c5b022eb3d9f7e2fd5620e5d63a7d21f32d5dec860787fa9df0"
+  "source_hash": "93d873f98e722cb90c591559c993ded4443cda4237490f9030f4f8c9bff653ae"
 }
