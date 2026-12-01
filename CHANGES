@@ -1,3 +1,9 @@
+1.0.2 2026-12-01
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-30
   - README.md: title and a section added stating that the deposit holds fNIRS recordings in SNIRF format, with acquisition and channel setup, the aggregate newborn cohort, the files, and the exact source release.
   - No data file changed.

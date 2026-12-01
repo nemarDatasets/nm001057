@@ -25,3 +25,16 @@ Group B: Part 1 = XyZ, Part 2 = XyX
 - Acquisition (paper, doi:10.7554/eLife.109096): NIRx NIRSport, light sources of 760 and 850 nm, 16 sources and 15 detectors forming 42 channels, positioned on the 10-20 system over the inferior frontal gyrus, superior temporal gyrus and parietal lobes; mean source-detector distance 2.13 cm; 7.63 Hz. Newborns were tested asleep. optodes.tsv gives standard 10-20 template coordinates (EasyCap/NIRx montage, mm) in the template columns, not positions measured on the infants.
 - Cohort (aggregate, participants.tsv): 45 newborns, 22 female and 23 male, aged 0-4 days; gestational age 37-41 weeks (44 given); birth weight 2400-4180 g (43 given). The paper reports newborns recruited at the University Hospital of Padova between May and September 2023, 32 of them analysed (18 female) and 11 excluded; the release does not say which of its 45 recordings the paper analysed.
 - Source release: Research Data Unipd, MVM Study with newborns, doi:10.25430/researchdata.cab.unipd.it.00001403 (item 1403, deposited 23 October 2024; files MVM_DATA-bids_NEW.zip and README.txt; CC BY 4.0). A newer version of the item was deposited on 28 May 2025; this deposit cites item 1403. The protocol text above is the release README.
+
+## Citation and contact
+
+Silvia Benavides-Varela. "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd". https://researchdata.cab.unipd.it/1403/. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study. (europepmc:PMC13293605 (openalex)).
+
+## At a glance
+
+- 45 participant(s); 45 SNIRF recording(s); task(s): mvm3; device (sidecar): NIRx NIRSPort ; sampling 7.6293919484280295 Hz (conversion is signal-identical; details in Conversion below).
