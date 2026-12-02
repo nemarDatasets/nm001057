@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "EthicsApprovals": [
-    "The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study. (europepmc:PMC13293605 (openalex))"
+    "The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study (eLife 2025, doi:10.7554/eLife.109096, PMC13293605)."
   ],
   "SourceDatasets": [
     {
@@ -16,7 +16,7 @@
     "https://doi.org/10.7554/elife.109096",
     "https://researchdata.cab.unipd.it/1403/"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Silvia Benavides-Varela"
   ],

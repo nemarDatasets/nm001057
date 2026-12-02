@@ -30,11 +30,16 @@ Group B: Part 1 = XyZ, Part 2 = XyX
 
 Silvia Benavides-Varela. "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd". https://researchdata.cab.unipd.it/1403/. This deposit is a signal-identical BIDS conversion of that release.
 
-## Licence and ethics status (2026-12-01)
+## Conversion
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study. (europepmc:PMC13293605 (openalex)).
+- Source files from Research Data Unipd item 1403 (doi:10.25430/researchdata.cab.unipd.it.00001403, MVM_DATA-bids_NEW.zip) were packaged into this BIDS-NIRS (BIDS 1.10) release without altering the 45 SNIRF signal files (84 channels = 42 source-detector pairs x 2 wavelengths at 7.63 Hz).
+- Accompanying BIDS sidecars (_nirs.json, _channels.tsv, _optodes.tsv, _coordsystem.json, participants.tsv) are preserved with aggregate cohort metadata only and no identifying information.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 licence of the Research Data Unipd source release (doi:10.25430/researchdata.cab.unipd.it.00001403).
+- Ethics approvals recorded in dataset_description.json: The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study (eLife 2025, doi:10.7554/eLife.109096, PMC13293605).
 
 ## At a glance
 
-- 45 participant(s); 45 SNIRF recording(s); task(s): mvm3; device (sidecar): NIRx NIRSPort ; sampling 7.6293919484280295 Hz (conversion is signal-identical; details in Conversion below).
+- 45 participant(s); 45 SNIRF recording(s); task(s): mvm3; device (sidecar): NIRx NIRSport; sampling 7.63 Hz (conversion is signal-identical; details in Conversion above).

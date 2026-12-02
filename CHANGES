@@ -1,3 +1,8 @@
+1.0.3 2026-12-02
+  - README.md: added Conversion section describing the signal-identical BIDS-NIRS SNIRF packaging from Research Data Unipd item 1403 (doi:10.25430/researchdata.cab.unipd.it.00001403) and removed false no-licence boilerplate for this CC-BY-4.0 deposit.
+  - dataset_description.json: cleaned EthicsApprovals citation format and bumped Version to 1.0.3 (was 1.0.2).
+  - No recording or data file changed.
+
 1.0.2 2026-12-01
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
