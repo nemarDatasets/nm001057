@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Verbal Episodic Processing in Newborns. — MVM Study with newborns - Research Data Unipd",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns tested in a verbal episodic memory paradigm. Infants were familiarized with a two-syllable word, exposed to an interfering word spoken by a different voice during retention, and then tested with either the familiar word or a novel word, in two parts separated by a silent interval. The data are provided in BIDS-NIRS format as SNIRF files covering inferior frontal, superior temporal and parietal regions.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport system using 760 and 850 nm light sources. The montage had 16 sources and 15 detectors forming 42 channels placed on the 10-20 system, with a mean source-detector distance of 2.13 cm and a sampling rate of about 7.63 Hz. Newborns aged 0-4 days were tested while asleep. The protocol had blocks of familiarization, interference and test, then 9 minutes of silence, then a second part with a swapped test condition (XyX/XyZ).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns tested on verbal episodic memory. Infants were familiarized with a two-syllable word, exposed to an acoustically different interfering word during retention, and then tested with either the familiarized word or a new word. The test was repeated in a second part with swapped conditions and different words and voices, allowing assessment of memory for words under interference in the first days of life.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport system (760 and 850 nm) using 16 sources and 15 detectors forming 42 channels, placed according to the 10-20 system over inferior frontal, superior temporal and parietal regions, at 7.63 Hz. Newborns were tested while asleep. Each session had two parts (familiarization, interference, test) separated by 9 minutes of silence. Group A heard XyX then XyZ; Group B heard XyZ then XyX.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "de733a69a619e75e32fd03431405dae5dc801eeaee44dcd0fee45cff27c8b414"
+  "source_hash": "cdc4e8e89a023932b396838ea260e2130fed5cf6ad10ef4027a7cca44455ca1b"
 }
