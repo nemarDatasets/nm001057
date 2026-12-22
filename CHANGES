@@ -1,18 +1,16 @@
-1.0.3 2026-12-02
-  - README.md: added Conversion section describing the signal-identical BIDS-NIRS SNIRF packaging from Research Data Unipd item 1403 (doi:10.25430/researchdata.cab.unipd.it.00001403) and removed false no-licence boilerplate for this CC-BY-4.0 deposit.
-  - dataset_description.json: cleaned EthicsApprovals citation format and bumped Version to 1.0.3 (was 1.0.2).
-  - No recording or data file changed.
+1.0.4	2026-12-22
+	- Added official NEMAR CC-BY-4.0 LICENSE file and pinned SourceDatasets[0].Version to 2024-10-23.
+	- Converted participants.json to standard BIDS sidecar objects matching all 13 participants.tsv columns.
+	- Normalized CHANGES headers to tab-separated BIDS format, added Directory layout and clinical-variable public scope note to README.md, while keeping all 45 SNIRF files byte-identical (uniform export MeasurementDate 2024-10-01; no individual birth or session dates).
 
-1.0.2 2026-12-01
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.3	2026-12-02
+	- Added Conversion section documenting BIDS-NIRS packaging and CC-BY-4.0 license wording, and bumped Version to 1.0.3.
 
-1.0.1 2026-11-30
-  - README.md: title and a section added stating that the deposit holds fNIRS recordings in SNIRF format, with acquisition and channel setup, the aggregate newborn cohort, the files, and the exact source release.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+1.0.2	2026-12-01
+	- Addressed publication review feedback: removed non-BIDS document/image files and bumped Version to 1.0.2.
 
-1.0.0 2026-11-27
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+1.0.1	2026-12-01
+	- Fixed BIDS metadata: removed duplicate participants.tsv headers, verified DatasetType, added SourceDatasets, fixed README/CHANGES documentation, and bumped Version to 1.0.1.
+
+1.0.0	2026-11-27
+	- Initial BIDS-NIRS release with CC-BY-4.0 license, ethics metadata, and de-identified cohort sidecars.

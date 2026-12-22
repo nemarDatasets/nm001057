@@ -1,41 +1,54 @@
 {
+  "participant_id": {
+    "Description": "Unique BIDS participant identifier (anonymized subject code)"
+  },
+  "group": {
+    "Description": "Experimental stimulus presentation order group (n/a when not populated in source table)"
+  },
   "age": {
-    "description": "age of the participant",
+    "Description": "Postnatal age of the newborn participant at testing",
     "Units": "days"
   },
   "sex": {
-    "description": "sex of the participant",
+    "Description": "Biological sex of the newborn participant",
     "Levels": {
-      "F": "female",
-      "M": "male"
+      "F": "Female",
+      "M": "Male"
     }
   },
   "gestational_age": {
-    "description": "gestational age of the participant",
-    "Units": "weeks",
-    "Description": "gestational age of the participant in weeks (converted from weeks+days)"
+    "Description": "Gestational age at birth converted from weeks and days into decimal weeks",
+    "Units": "weeks"
   },
   "weight": {
-    "description": "weight of the participant at birth",
-    "Units": "grams"
+    "Description": "Birth weight of the newborn participant",
+    "Units": "g"
   },
-  "lenght": {
-    "description": "lenght of the participant at birth",
+  "length": {
+    "Description": "Body length at birth of the newborn participant",
     "Units": "cm"
   },
   "head_circunference": {
-    "description": "head circunference of the participant at birth",
+    "Description": "Head circumference at birth of the newborn participant (retaining upstream column spelling 'head_circunference')",
     "Units": "cm"
   },
   "delivery": {
-    "description": "birth delivary",
+    "Description": "Mode of delivery",
     "Levels": {
-      "N": "normal delivary",
-      "CS": "c-section delivary"
+      "N": "Normal (vaginal) delivery",
+      "CS": "Cesarean section"
     }
   },
-  "APGAR1": "APGAR score at 1 minute after birth",
-  "APGAR5": "APGAR score at 5 minutes after birth",
-  "APGAR10": "APGAR score at 10 minutes after birth",
-  "languages": "languages spoken at home during pregnancy"
+  "APGAR1": {
+    "Description": "APGAR score at 1 minute after birth (0-10 scale)"
+  },
+  "APGAR2": {
+    "Description": "Second post-birth APGAR score recorded in upstream table (column header 'APGAR2', 0-10 scale)"
+  },
+  "AGGAR10": {
+    "Description": "APGAR score at 10 minutes after birth (retaining upstream column spelling 'AGGAR10', 0-10 scale)"
+  },
+  "languages": {
+    "Description": "Languages spoken in the infant's home environment during pregnancy as reported in the upstream dataset"
+  }
 }
