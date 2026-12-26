@@ -1,6 +1,6 @@
 # MVM Study with newborns (Benavides-Varela et al., 2024)
 
-This BIDS release contains all 45 raw fNIRS recordings in SNIRF format from the newborn verbal memory study in Research Data Unipd item 1403. Each newborn has one continuous recording. The study tested whether sleeping newborns recognized a familiar word after hearing a different word during the retention interval.
+This BIDS release contains all 45 raw fNIRS recordings in SNIRF format from the newborn verbal memory study in Research Data Unipd item 1403. Each newborn has one continuous recording. The study tested whether newborns recognized a familiar word after hearing a different word during the retention interval.
 
 ## Source
 
@@ -20,13 +20,24 @@ The source task label `mvm3` denotes the verbal memory experiment with interfere
 
 ## Acquisition
 
-The authors used a NIRx NIRSport system at 7.63 Hz with 16 sources and 15 detectors. The 42 source–detector pairs each contribute two wavelengths (760 and 850 nm), giving 84 continuous-wave amplitude channels per recording. Channel tables report volts as in the source. The paper describes 10–20 placement over frontal, temporal and parietal regions and a mean source–detector separation of 2.13 cm. The optode tables give template coordinates in millimetres. The recordings retain their original sampling rates, approximately 7.63 Hz.
+The authors used a NIRx NIRSport system at 7.63 Hz with 16 sources and 15 detectors. The 42 source–detector pairs each contribute two wavelengths (760 and 850 nm), giving 84 continuous-wave amplitude channels per recording. Channel tables report volts as in the source. The paper describes 10–20 placement over frontal, temporal and parietal regions and a mean source–detector separation of 2.13 cm. The optode tables give template coordinates in millimetres. The deposited recordings are sampled at approximately 7.63 Hz.
+
+### Auxiliary streams
+
+Each `*_channels.tsv` table lists 84 optical measurements, matching `NIRSChannelCount` in its NIRS sidecar. The SNIRF files also contain 66 auxiliary time series, stored separately from the optical data.
+
+| Recordings | Auxiliary streams per recording | Values |
+| ---: | --- | --- |
+| 21 | `aux1` and `aux2` | Both vary over time. |
+| 24 | `aux1` only | Every sample is zero. |
+
+Each auxiliary stream uses the same sample times as its recording’s optical data, with zero time offset. The SNIRF labels give no signal type or physical unit.
 
 ## Conversion and files
 
 Each `sub-*/nirs/` folder contains one `task-mvm3_run-01` SNIRF recording, its NIRS JSON sidecar, channel and optode tables with JSON dictionaries, and a coordinate-system JSON file. The archive and standalone documentation are omitted here. This README summarizes the protocol. Automated quality summaries are in `derivatives/neuralreport/`.
 
-The current 45 SNIRF headers use neutral subject labels and store `unknown` for both `MeasurementDate` and `MeasurementTime`. Signals, relative sample times and stimulus timing are preserved. Stimulus markers remain in the SNIRF files. Earlier revisions contain the original timestamp fields.
+The current 45 SNIRF headers use neutral subject labels and store `unknown` for both `MeasurementDate` and `MeasurementTime`. Signals, relative sample times and stimulus timing are preserved. Stimulus markers remain in the SNIRF files. Git history also references 45 earlier SNIRF objects with the original timestamp fields. These represent earlier copies of the same recordings.
 
 ## Ethics
 

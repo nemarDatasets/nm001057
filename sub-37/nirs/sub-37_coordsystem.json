@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
-  "NIRSCoordinateSystemDescription": "Standard 10-20 template coordinates from EasyCap/NIRx montage",
+  "NIRSCoordinateSystemDescription": "Standard 10-20 template coordinates from EasyCap/NIRx montage. Source landmarks (mm): nz: 0.000 67.306 -28.155, ar: 48.518 9.412 -32.477, al: -48.518 9.412 -32.477, cz: 0.000 9.097 52.635.",
   "NIRSCoordinateUnits": "mm"
 }

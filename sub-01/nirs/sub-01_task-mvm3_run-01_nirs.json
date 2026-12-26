@@ -3,7 +3,7 @@
   "InstitutionName": "University of Padova",
   "Manufacturer": "NIRx",
   "ManufacturersModelName": "NIRSport",
-  "TaskDescription": "newborns verbal memory task",
+  "TaskDescription": "Newborn verbal memory task with an interfering word between familiarization and test blocks.",
   "SamplingFrequency": 7.6293919484280295,
   "NIRSChannelCount": 84,
   "NIRSSourceOptodeCount": 16,
