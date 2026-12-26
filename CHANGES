@@ -1,36 +1,36 @@
 1.0.8	2026-12-26
-	- Distinguish 84 optical channels per recording from the variable and all-zero SNIRF auxiliary streams in the README.
-	- Clarify the memory task in all NIRS sidecars and move the 44 supplied landmark descriptions to the coordinate-system sidecars. Remove misplaced table definitions from the NIRS sidecars.
-	- Refresh NeuralReport for all 45 recordings.
+  - Distinguish 84 optical channels per recording from the variable and all-zero SNIRF auxiliary streams in the README.
+  - Clarify the memory task in all NIRS sidecars and move the 44 supplied landmark descriptions to the coordinate-system sidecars. Remove misplaced table definitions from the NIRS sidecars.
+  - Refresh NeuralReport for all 45 recordings.
 
 1.0.7	2026-12-26
-	- Limit participants.tsv to neutral identifiers and report cohort characteristics in aggregate.
-	- Document the source archive, the paper's analysis sample and the scope of timestamp removal.
-	- Use the source voltage unit in the BIDS units column for all 45 channel tables and refresh NeuralReport.
+  - Limit participants.tsv to neutral identifiers and report cohort characteristics in aggregate.
+  - Document the source archive, the paper's analysis sample and the scope of timestamp removal.
+  - Use the source voltage unit in the BIDS units column for all 45 channel tables and refresh NeuralReport.
 
 1.0.6	2026-12-26
-	- Fixed device model name and cap manufacturer field in all 45 NIRS sidecars and corrected the task description.
-	- Added .gitattributes keeping derivatives in regular Git and completed the source and ethics documentation.
+  - Fixed device model name and cap manufacturer field in all 45 NIRS sidecars and corrected the task description.
+  - Added .gitattributes keeping derivatives in regular Git and completed the source and ethics documentation.
 
 1.0.5	2026-12-26
-	- Set MeasurementDate and MeasurementTime to unknown in all 45 SNIRF headers; signals, sample times and stimulus events are unchanged.
-	- Relabelled subjects sub-01 to sub-45.
-	- Coarsened age, gestational age, birth weight, birth length, head circumference and home language in participants.tsv and updated participants.json.
-	- Set Name to the title of the source record, quoted the ethics approval exactly, and added a Source section to README.md.
+  - Set MeasurementDate and MeasurementTime to unknown in all 45 SNIRF headers; signals, sample times and stimulus events are unchanged.
+  - Relabelled subjects sub-01 to sub-45.
+  - Coarsened age, gestational age, birth weight, birth length, head circumference and home language in participants.tsv and updated participants.json.
+  - Set Name to the title of the source record, quoted the ethics approval exactly, and added a Source section to README.md.
 
 1.0.4	2026-12-22
-	- Added official NEMAR CC-BY-4.0 LICENSE file and pinned SourceDatasets[0].Version to 2024-10-23.
-	- Converted participants.json to standard BIDS sidecar objects matching all 13 participants.tsv columns.
-	- Normalized CHANGES headers to tab-separated BIDS format, added Directory layout and clinical-variable public scope note to README.md, while keeping all 45 SNIRF files byte-identical.
+  - Added official NEMAR CC-BY-4.0 LICENSE file and pinned SourceDatasets[0].Version to 2024-10-23.
+  - Converted participants.json to standard BIDS sidecar objects matching all 13 participants.tsv columns.
+  - Normalized CHANGES headers to tab-separated BIDS format, added Directory layout and clinical-variable public scope note to README.md, while keeping all 45 SNIRF files byte-identical.
 
 1.0.3	2026-12-02
-	- Added Conversion section documenting BIDS-NIRS packaging and CC-BY-4.0 license wording, and bumped Version to 1.0.3.
+  - Added Conversion section documenting BIDS-NIRS packaging and CC-BY-4.0 license wording, and bumped Version to 1.0.3.
 
 1.0.2	2026-12-01
-	- Addressed publication review feedback: removed non-BIDS document/image files and bumped Version to 1.0.2.
+  - Addressed publication review feedback: removed non-BIDS document/image files and bumped Version to 1.0.2.
 
 1.0.1	2026-12-01
-	- Fixed BIDS metadata: removed duplicate participants.tsv headers, verified DatasetType, added SourceDatasets, fixed README/CHANGES documentation, and bumped Version to 1.0.1.
+  - Fixed BIDS metadata: removed duplicate participants.tsv headers, verified DatasetType, added SourceDatasets, fixed README/CHANGES documentation, and bumped Version to 1.0.1.
 
 1.0.0	2026-11-27
-	- Initial BIDS-NIRS release with CC-BY-4.0 license, ethics metadata, and de-identified cohort sidecars.
+  - Initial BIDS-NIRS release with CC-BY-4.0 license, ethics metadata, and de-identified cohort sidecars.
