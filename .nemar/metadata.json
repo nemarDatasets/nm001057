@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MVM Study with newborns (Benavides-Varela et al., 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns tested on a verbal memory paradigm. Infants were familiarized with a two-syllable word, exposed to an interfering acoustically different word, and then tested with either the familiar word or a new word. The paradigm was repeated after a 9-minute silent interval with swapped conditions. The recordings are provided in SNIRF format and organized according to BIDS-NIRS.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport system using 760 and 850 nm light sources. The montage had 16 sources and 15 detectors forming 42 channels placed on the 10-20 system over the inferior frontal, superior temporal and parietal regions, sampled at 7.63 Hz. Newborns were tested while asleep. Each session had a familiarization, interference and test phase, then 9 minutes of silence, then a second part with a different word and voices.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 45 sleeping newborns in a verbal memory study with an interference paradigm. Infants were familiarized with a two-syllable word, heard an interfering word, and were then tested with either the familiar or a novel word, to assess recognition of the familiar word. The associated paper (Visibelli et al.) analyzed 32 infants and excluded 11; the source table does not identify the analysis subset, so this release includes all 45 recordings without assigning inclusion status. Data are provided in BIDS format as SNIRF files with channel and optode metadata.",
+  "methods_description": "Recordings used a NIRx NIRSport continuous-wave system sampled at about 7.63 Hz, with 16 sources and 15 detectors forming 42 source-detector pairs at 760 and 850 nm (84 channels). Optodes were placed following the 10-20 system over frontal, temporal and parietal regions, with a mean source-detector separation of 2.13 cm. Each part comprised five familiarization blocks (X), five interference blocks (y) and five test blocks (X or Z), separated by nine minutes of silence.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,29 @@
       "term": "verbal memory"
     },
     {
+      "term": "word recognition"
+    },
+    {
       "term": "interference"
     },
     {
-      "term": "speech perception"
+      "term": "sleep"
     },
     {
-      "term": "SNIRF"
+      "term": "memory"
+    },
+    {
+      "term": "auditory"
+    },
+    {
+      "term": "Infant, Newborn",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5a1a406017ea0bf2865cbb593b60d9b48f01d54681cb49dad5dee9e32c397ac6"
+  "source_hash": "4dba7c4877ec326b7e1204c87a67bb56157011ad5c20048af7dc7d4a7239fa0f"
 }
