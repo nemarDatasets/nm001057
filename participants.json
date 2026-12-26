@@ -1,58 +1,5 @@
 {
   "participant_id": {
-    "Description": "Unique BIDS participant identifier (anonymized subject code)"
-  },
-  "group": {
-    "Description": "Experimental stimulus presentation order group (n/a when not populated in source table)"
-  },
-  "age": {
-    "Description": "Postnatal age of the newborn participant at testing, in completed weeks",
-    "Units": "weeks"
-  },
-  "sex": {
-    "Description": "Biological sex of the newborn participant",
-    "Levels": {
-      "F": "Female",
-      "M": "Male"
-    }
-  },
-  "gestational_age": {
-    "Description": "Gestational age at birth, in completed weeks",
-    "Units": "weeks"
-  },
-  "weight": {
-    "Description": "Birth weight of the newborn participant, rounded to the nearest 100 g",
-    "Units": "g"
-  },
-  "length": {
-    "Description": "Body length at birth of the newborn participant, rounded to the nearest cm",
-    "Units": "cm"
-  },
-  "head_circunference": {
-    "Description": "Head circumference at birth, rounded to the nearest cm (retaining upstream column spelling 'head_circunference')",
-    "Units": "cm"
-  },
-  "delivery": {
-    "Description": "Mode of delivery",
-    "Levels": {
-      "N": "Normal (vaginal) delivery",
-      "CS": "Cesarean section"
-    }
-  },
-  "APGAR1": {
-    "Description": "APGAR score at 1 minute after birth (0-10 scale)"
-  },
-  "APGAR2": {
-    "Description": "Second post-birth APGAR score recorded in upstream table (column header 'APGAR2', 0-10 scale)"
-  },
-  "AGGAR10": {
-    "Description": "APGAR score at 10 minutes after birth (retaining upstream column spelling 'AGGAR10', 0-10 scale)"
-  },
-  "languages": {
-    "Description": "Languages spoken in the infant's home environment, grouped",
-    "Levels": {
-      "italian": "Italian only",
-      "other": "Another language, alone or with Italian"
-    }
+    "Description": "Neutral participant label linking each newborn to one recording folder."
   }
 }

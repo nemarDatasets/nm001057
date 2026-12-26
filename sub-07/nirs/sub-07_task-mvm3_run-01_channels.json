@@ -14,7 +14,7 @@
   "wavelength_nominal": {
     "Description": "Wavelength of light in nm"
   },
-  "unit": {
-    "Description": "Physical unit of the value represented in this channel"
+  "units": {
+    "Description": "Physical unit of the continuous-wave amplitude as reported in the source channel table (V for volts)."
   }
 }

@@ -1,46 +1,46 @@
-participant_id	group	age	sex	gestational_age	weight	length	head_circunference	delivery	APGAR1	APGAR2	AGGAR10	languages
-sub-01	n/a	0	F	40	4200	51	35	N	9	10	10	italian
-sub-02	n/a	0	F	38	3200	51	34	N	9	10	10	italian
-sub-03	n/a	0	F	n/a	n/a	n/a	n/a	N	n/a	n/a	n/a	n/a
-sub-04	n/a	0	M	40	3000	50	34	N	9	10	10	italian
-sub-05	n/a	0	M	38	3000	48	34	N	9	10	10	italian
-sub-06	n/a	0	M	41	3400	49	33	N	9	10	10	italian
-sub-07	n/a	0	M	39	3600	50	35	CS	9	10	10	italian
-sub-08	n/a	0	F	39	3000	n/a	n/a	N	n/a	n/a	n/a	n/a
-sub-09	n/a	0	F	39	3800	50	35	N	9	10	10	n/a
-sub-10	n/a	0	M	38	3500	51	34	CS	9	10	10	italian
-sub-11	n/a	0	M	38	2600	51	32	N	9	10	10	italian
-sub-12	n/a	0	M	37	2500	47	32	CS	9	10	10	n/a
-sub-13	n/a	0	F	40	3700	51	36	N	9	10	10	italian
-sub-14	n/a	0	F	37	3100	48	35	CS	9	10	10	italian
-sub-15	n/a	0	M	38	3900	50	36	CS	9	10	10	n/a
-sub-16	n/a	0	F	39	3300	48	34	N	9	10	10	italian
-sub-17	n/a	0	M	38	2700	46	35	CS	9	10	10	italian
-sub-18	n/a	0	F	40	3100	49	35	N	9	10	10	other
-sub-19	n/a	0	M	38	3300	n/a	n/a	CS	n/a	n/a	n/a	italian
-sub-20	n/a	0	M	39	3300	n/a	n/a	N	n/a	n/a	n/a	italian
-sub-21	n/a	0	M	40	3400	48	35	N	9	10	10	italian
-sub-22	n/a	0	M	39	4000	51	36	N	8	9	10	other
-sub-23	n/a	0	M	37	2400	n/a	n/a	N	n/a	n/a	n/a	n/a
-sub-24	n/a	0	M	40	4000	51	35	N	9	10	10	other
-sub-25	n/a	0	F	40	3300	49	35	CS	9	10	10	italian
-sub-26	n/a	0	F	39	3300	50	34	N	9	10	10	italian
-sub-27	n/a	0	F	40	3600	50	36	N	9	10	10	italian
-sub-28	n/a	0	F	38	n/a	n/a	n/a	N	n/a	n/a	n/a	n/a
-sub-29	n/a	0	M	40	4000	53	35	N	9	10	10	n/a
-sub-30	n/a	0	F	39	3300	48	35	N	9	10	n/a	italian
-sub-31	n/a	0	F	38	3600	n/a	36	CS	9	10	10	n/a
-sub-32	n/a	0	M	38	3500	50	34	N	7	8	8	italian
-sub-33	n/a	0	F	38	3000	47	33	CS	9	10	10	italian
-sub-34	n/a	0	F	40	3300	48	35	N	9	10	10	other
-sub-35	n/a	0	F	37	3200	n/a	33	N	9	10	10	italian
-sub-36	n/a	0	M	39	3400	49	34	N	9	10	10	italian
-sub-37	n/a	0	M	39	3300	50	34	N	9	10	10	italian
-sub-38	n/a	0	M	39	3400	51	34	N	9	10	10	italian
-sub-39	n/a	0	F	40	3400	48	35	CS	9	10	10	italian
-sub-40	n/a	0	M	39	3300	49	36	CS	3	7	10	italian
-sub-41	n/a	0	M	39	3300	47	34	N	9	10	10	italian
-sub-42	n/a	0	M	39	3500	49	36	N	9	10	10	italian
-sub-43	n/a	0	F	40	3300	51	35	N	9	10	10	italian
-sub-44	n/a	0	F	40	3200	48	34	N	9	10	10	italian
-sub-45	n/a	0	F	39	3900	48	35	N	9	10	10	italian
+participant_id
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+sub-08
+sub-09
+sub-10
+sub-11
+sub-12
+sub-13
+sub-14
+sub-15
+sub-16
+sub-17
+sub-18
+sub-19
+sub-20
+sub-21
+sub-22
+sub-23
+sub-24
+sub-25
+sub-26
+sub-27
+sub-28
+sub-29
+sub-30
+sub-31
+sub-32
+sub-33
+sub-34
+sub-35
+sub-36
+sub-37
+sub-38
+sub-39
+sub-40
+sub-41
+sub-42
+sub-43
+sub-44
+sub-45
