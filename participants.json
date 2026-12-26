@@ -6,8 +6,8 @@
     "Description": "Experimental stimulus presentation order group (n/a when not populated in source table)"
   },
   "age": {
-    "Description": "Postnatal age of the newborn participant at testing",
-    "Units": "days"
+    "Description": "Postnatal age of the newborn participant at testing, in completed weeks",
+    "Units": "weeks"
   },
   "sex": {
     "Description": "Biological sex of the newborn participant",
@@ -17,19 +17,19 @@
     }
   },
   "gestational_age": {
-    "Description": "Gestational age at birth converted from weeks and days into decimal weeks",
+    "Description": "Gestational age at birth, in completed weeks",
     "Units": "weeks"
   },
   "weight": {
-    "Description": "Birth weight of the newborn participant",
+    "Description": "Birth weight of the newborn participant, rounded to the nearest 100 g",
     "Units": "g"
   },
   "length": {
-    "Description": "Body length at birth of the newborn participant",
+    "Description": "Body length at birth of the newborn participant, rounded to the nearest cm",
     "Units": "cm"
   },
   "head_circunference": {
-    "Description": "Head circumference at birth of the newborn participant (retaining upstream column spelling 'head_circunference')",
+    "Description": "Head circumference at birth, rounded to the nearest cm (retaining upstream column spelling 'head_circunference')",
     "Units": "cm"
   },
   "delivery": {
@@ -49,6 +49,10 @@
     "Description": "APGAR score at 10 minutes after birth (retaining upstream column spelling 'AGGAR10', 0-10 scale)"
   },
   "languages": {
-    "Description": "Languages spoken in the infant's home environment during pregnancy as reported in the upstream dataset"
+    "Description": "Languages spoken in the infant's home environment, grouped",
+    "Levels": {
+      "italian": "Italian only",
+      "other": "Another language, alone or with Italian"
+    }
   }
 }

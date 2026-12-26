@@ -1,3 +1,9 @@
+1.0.5	2026-12-26
+	- Set MeasurementDate and MeasurementTime to unknown in all 45 SNIRF headers; signals, sample times and stimulus events are unchanged.
+	- Relabelled subjects sub-01 to sub-45.
+	- Coarsened age, gestational age, birth weight, birth length, head circumference and home language in participants.tsv and updated participants.json.
+	- Set Name to the title of the source record, quoted the ethics approval exactly, and added a Source section to README.md.
+
 1.0.4	2026-12-22
 	- Added official NEMAR CC-BY-4.0 LICENSE file and pinned SourceDatasets[0].Version to 2024-10-23.
 	- Converted participants.json to standard BIDS sidecar objects matching all 13 participants.tsv columns.
