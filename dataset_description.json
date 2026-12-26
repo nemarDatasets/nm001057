@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "EthicsApprovals": [
-    "The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study."
+    "Informed consent for participation in the experiment was obtained from parents. The Ethics Committee for Clinical Research of the Province of Padova, Italy, approved the study."
   ],
   "SourceDatasets": [
     {
@@ -17,7 +17,7 @@
     "https://doi.org/10.7554/elife.109096",
     "https://researchdata.cab.unipd.it/1403/"
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "Authors": [
     "Silvia Benavides-Varela"
   ],

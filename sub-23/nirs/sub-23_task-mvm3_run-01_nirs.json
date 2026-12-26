@@ -2,13 +2,12 @@
   "TaskName": "mvm3",
   "InstitutionName": "University of Padova",
   "Manufacturer": "NIRx",
-  "ManufacturersModelName": "NIRSPort ",
-  "TaskDescription": "newbonrs verbal memory task",
+  "ManufacturersModelName": "NIRSport",
+  "TaskDescription": "newborns verbal memory task",
   "SamplingFrequency": 7.6293919484280295,
   "NIRSChannelCount": 84,
   "NIRSSourceOptodeCount": 16,
   "NIRSDetectorOptodeCount": 15,
-  "CapManafacturer": "EasyCap",
   "name": "Name of the optode",
   "type": "Type of optode",
   "source": "Name of the source",
@@ -23,5 +22,6 @@
   "NIRSCoordinateSystem": "Name of the optode",
   "NIRSCoordinateUnits": "mm",
   "NIRSCoordinateSystemDescription": "nz: 0.000 67.306 -28.155, ar: 48.518 9.412 -32.477, al: -48.518 9.412 -32.477, cz: 0.000 9.097 52.635",
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "CapManufacturer": "EasyCap"
 }
