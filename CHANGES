@@ -1,3 +1,7 @@
+1.0.9	2026-12-27
+  - Added status and status_description to the 45 channel tables and marked 381 of 3,780 channels bad, because their median amplitude is below 0.1 mV. README gives the limit and the number per recording.
+  - README: noted that neither the source record's title and summary nor the paper explains the abbreviation MVM. No recording changed.
+
 1.0.8	2026-12-26
   - Distinguish 84 optical channels per recording from the variable and all-zero SNIRF auxiliary streams in the README.
   - Clarify the memory task in all NIRS sidecars and move the 44 supplied landmark descriptions to the coordinate-system sidecars. Remove misplaced table definitions from the NIRS sidecars.

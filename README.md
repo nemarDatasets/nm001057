@@ -1,6 +1,6 @@
 # MVM Study with newborns (Benavides-Varela et al., 2024)
 
-This BIDS release contains all 45 raw fNIRS recordings in SNIRF format from the newborn verbal memory study in Research Data Unipd item 1403. Each newborn has one continuous recording. The study tested whether newborns recognized a familiar word after hearing a different word during the retention interval.
+This BIDS release contains all 45 raw fNIRS recordings in SNIRF format from the newborn verbal memory study in Research Data Unipd item 1403. Each newborn has one continuous recording. The study tested whether newborns recognized a familiar word after hearing a different word during the retention interval. The Name follows the title of the source record; neither the record's title and summary nor the paper explains the abbreviation MVM.
 
 ## Source
 
@@ -21,6 +21,14 @@ The source task label `mvm3` denotes the verbal memory experiment with interfere
 ## Acquisition
 
 The authors used a NIRx NIRSport system at 7.63 Hz with 16 sources and 15 detectors. The 42 source–detector pairs each contribute two wavelengths (760 and 850 nm), giving 84 continuous-wave amplitude channels per recording. Channel tables report volts as in the source. The paper describes 10–20 placement over frontal, temporal and parietal regions and a mean source–detector separation of 2.13 cm. The optode tables give template coordinates in millimetres. The deposited recordings are sampled at approximately 7.63 Hz.
+
+### Channels with almost no light
+
+In 21 of the 45 recordings, some channels received almost no light. A channel is marked `bad` in `*_channels.tsv` when the median of its amplitude over the whole recording is below 0.1 mV (0.0001 V). This applies to 381 of the 3,780 channels. The median of the other channels is typically about 0.3 V. Number of bad channels out of 84:
+
+`sub-04` 2, `sub-05` 2, `sub-06` 2, `sub-08` 2, `sub-11` 53, `sub-13` 48, `sub-14` 80, `sub-17` 2, `sub-22` 49, `sub-23` 49, `sub-24` 44, `sub-25` 4, `sub-26` 4, `sub-27` 2, `sub-28` 4, `sub-29` 10, `sub-32` 4, `sub-33` 4, `sub-34` 7, `sub-37` 5, `sub-42` 4.
+
+NEMAR chose this limit. The authors used other criteria: saturation, signal-to-noise ratio and scalp coupling index. Eleven more channels lie between 0.1 and 0.3 mV and keep the status `good`. None lies between 0.3 and 1 mV. The status `good` says nothing about movement or contact with the scalp.
 
 ### Auxiliary streams
 
