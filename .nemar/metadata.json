@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MVM Study with newborns (Benavides-Varela et al., 2024)",
-  "description": "Raw fNIRS recordings (SNIRF format) from 45 newborns performing a verbal memory task with an interfering word. The study tested whether newborns recognize a familiar two-syllable word after hearing a different word during the retention interval. Recordings used a NIRx NIRSport system with 84 continuous-wave channels over frontal, temporal and parietal regions. The release contains all 45 recorded infants. The associated paper (Visibelli et al.) describes 32 infants included in analysis and 11 excluded, and the source table does not identify the analysis subset.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport system at about 7.63 Hz using 16 sources and 15 detectors (42 source-detector pairs, 760 and 850 nm), with 10-20 placement and a mean source-detector separation of 2.13 cm. Each of two parts comprised five blocks of familiarization with a word (X), five blocks with an interfering word (y), and five test blocks with the familiar word (X) or a new word (Z). The two parts were separated by nine minutes of silence.",
+  "description": "Raw fNIRS recordings in SNIRF format from 45 newborns who took part in a verbal memory study with an interference condition. Infants were familiarized with a two-syllable word, heard an interfering word, and were then tested with either the familiar word or a new word, to assess whether newborns recognize the familiar word after interference. Recordings were acquired with a NIRx NIRSport system (84 channels, 760 and 850 nm) and are organized in BIDS.",
+  "methods_description": "Recordings used a NIRx NIRSport continuous-wave system sampled at about 7.63 Hz, with 16 sources and 15 detectors forming 42 source-detector pairs at two wavelengths (760 and 850 nm), giving 84 channels. Optodes were placed over frontal, temporal and parietal regions following the 10-20 system. Each session had two parts, each with five familiarization blocks (word X), five interference blocks (word y) and five test blocks (X or a new word Z), separated by nine minutes of silence. Group A heard XyX then XyZ and group B the reverse order.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,9 +20,6 @@
     },
     {
       "term": "verbal memory"
-    },
-    {
-      "term": "memory"
     },
     {
       "term": "word recognition"
@@ -50,7 +47,7 @@
     {
       "identifier": "10.7554/elife.109096",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001057",
@@ -79,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "241a7ce219fb6cd8d4463d7b07dbdadbea55d8a1933d4c7e45408ba7d8f24c59"
+  "source_hash": "fb921afd9f7c044c58d2c19ae053891ed3072d30402083bb4ed623cad0d5441b"
 }
