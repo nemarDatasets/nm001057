@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MVM Study with newborns: fNIRS of 45 newborns in a verbal memory task with an interfering word (Benavides-Varela et al., 2024)",
-  "description": "Raw fNIRS recordings from 45 newborns performing a verbal memory task with an interfering word. Each recording has five familiarization blocks with a two-syllable word, five blocks with an interfering word, and five test blocks with either the familiar word or a new word. The task tested whether newborns recognize a familiar word after hearing a different word during the retention interval. Data are in SNIRF format, organized according to BIDS.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at about 7.63 Hz, using 16 sources and 15 detectors. The 42 source-detector pairs at 760 and 850 nm gave 84 channels per recording. Optodes were placed over frontal, temporal and parietal regions following the 10-20 system, with a mean source-detector separation of 2.13 cm. Each infant heard two parts separated by nine minutes of silence. Group A heard XyX then XyZ, and group B heard the reverse order. Channels with a median amplitude below 0.1 mV were marked bad.",
+  "description": "Raw fNIRS recordings from 45 newborns performing a verbal memory task with an interfering word. Infants were familiarized with a two-syllable word, heard an interfering word during the retention interval, and were then tested with either the familiar or a new word. The recordings are in SNIRF format and were acquired with a NIRx NIRSport system (84 channels, 760 and 850 nm). The dataset is a BIDS conversion of a Research Data Unipd deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport at about 7.63 Hz using 16 sources and 15 detectors (42 source-detector pairs, 760 and 850 nm). Optodes were placed over frontal, temporal and parietal regions following the 10-20 system. Each of the two parts of the session had five familiarization blocks (X), five interference blocks (y) and five test blocks (X or new word Z), separated by nine minutes of silence.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "verbal memory"
     },
     {
-      "term": "word recognition"
+      "term": "interference"
     },
     {
-      "term": "interference"
+      "term": "auditory word recognition"
     },
     {
       "term": "Infant, Newborn",
@@ -33,9 +33,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Memory",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e62d08d7c9e62903cab96f4a7d45f826b2ddb56eb38dfdbd7984680b52cd4636"
+  "source_hash": "54ff4c14f56a7256b5830fc1b9cc9445bb991d03fcd56303942266761a4ee333"
 }
