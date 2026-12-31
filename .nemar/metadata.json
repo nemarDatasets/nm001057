@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "MVM Study with newborns (Benavides-Varela et al., 2024)",
-  "description": "Raw fNIRS recordings in SNIRF format from 45 newborns who took part in a verbal memory study with an interference condition. Infants were familiarized with a two-syllable word, heard an interfering word, and were then tested with either the familiar word or a new word, to assess whether newborns recognize the familiar word after interference. Recordings were acquired with a NIRx NIRSport system (84 channels, 760 and 850 nm) and are organized in BIDS.",
-  "methods_description": "Recordings used a NIRx NIRSport continuous-wave system sampled at about 7.63 Hz, with 16 sources and 15 detectors forming 42 source-detector pairs at two wavelengths (760 and 850 nm), giving 84 channels. Optodes were placed over frontal, temporal and parietal regions following the 10-20 system. Each session had two parts, each with five familiarization blocks (word X), five interference blocks (word y) and five test blocks (X or a new word Z), separated by nine minutes of silence. Group A heard XyX then XyZ and group B the reverse order.",
+  "title": "MVM Study with newborns: fNIRS of 45 newborns in a verbal memory task with an interfering word (Benavides-Varela et al., 2024)",
+  "description": "Raw fNIRS recordings from 45 newborns performing a verbal memory task with an interfering word. Each recording has five familiarization blocks with a two-syllable word, five blocks with an interfering word, and five test blocks with either the familiar word or a new word. The task tested whether newborns recognize a familiar word after hearing a different word during the retention interval. Data are in SNIRF format, organized according to BIDS.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at about 7.63 Hz, using 16 sources and 15 detectors. The 42 source-detector pairs at 760 and 850 nm gave 84 channels per recording. Optodes were placed over frontal, temporal and parietal regions following the 10-20 system, with a mean source-detector separation of 2.13 cm. Each infant heard two parts separated by nine minutes of silence. Group A heard XyX then XyZ, and group B heard the reverse order. Channels with a median amplitude below 0.1 mV were marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -66,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "876 MB (91 files)"
+    "433 MB (46 files)"
   ],
   "formats": [
     ".html",
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fb921afd9f7c044c58d2c19ae053891ed3072d30402083bb4ed623cad0d5441b"
+  "source_hash": "e62d08d7c9e62903cab96f4a7d45f826b2ddb56eb38dfdbd7984680b52cd4636"
 }
