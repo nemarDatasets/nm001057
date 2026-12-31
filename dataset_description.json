@@ -1,5 +1,5 @@
 {
-  "Name": "MVM Study with newborns (Benavides-Varela et al., 2024)",
+  "Name": "MVM Study with newborns: fNIRS of 45 newborns in a verbal memory task with an interfering word (Benavides-Varela et al., 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -17,7 +17,7 @@
     "https://doi.org/10.7554/elife.109096",
     "https://researchdata.cab.unipd.it/1403/"
   ],
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "Authors": [
     "Silvia Benavides-Varela"
   ],
