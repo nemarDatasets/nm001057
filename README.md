@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001057-blue)](https://doi.org/10.82901/nemar.nm001057)
+
 # MVM Study with newborns: fNIRS of 45 newborns in a verbal memory task with an interfering word (Benavides-Varela et al., 2024)
 
 This BIDS release contains all 45 raw fNIRS recordings in SNIRF format from the newborn verbal memory study in Research Data Unipd item 1403. Each newborn has one continuous recording. The study tested whether newborns recognized a familiar word after hearing a different word during the retention interval. The Name begins with the title of the source record; neither the record's title and summary nor the paper explains the abbreviation MVM.
